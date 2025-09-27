@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WebRTC Video Chat</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>WebRTC Video Chat</h1>
+      <form id="joinForm">
+        <input id="roomInput" type="text" placeholder="Room ID (e.g. my-room)" required />
+        <button type="submit">Join</button>
+      </form>
+      <div id="status"></div>
+      <div class="videos">
+        <div>
+          <h3>You</h3>
+          <video id="localVideo" autoplay playsinline muted></video>
+        </div>
+        <div>
+          <h3>Peer</h3>
+          <video id="remoteVideo" autoplay playsinline></video>
+        </div>
+      </div>
+      <div class="controls">
+        <button id="startCallBtn" disabled>Start Call</button>
+        <button id="hangupBtn" disabled>Hang Up</button>
+      </div>
+    </div>
+
+    <script src="/script.js"></script>
+  </body>
+  </html>
+
+
