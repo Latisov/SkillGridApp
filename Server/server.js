@@ -26,7 +26,8 @@ const PORT = 3000;
 
 // Serve static image files
 app.use("/images", express.static(path.join(__dirname, "images")));
-app.use(cors({ credentials: true, origin: "http://localhost:3001" }));
+// app.use(cors({ credentials: true, origin: "http://localhost:3001" }));
+app.use(cors({ credentials: true, origin: "https://skillgridapp-clien.onrender.com" }));
 app.use(express.json());
 
 // Session middleware
